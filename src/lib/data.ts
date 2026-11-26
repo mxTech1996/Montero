@@ -128,7 +128,7 @@ export const dataSite = {
     {
       name: "Raul Dominguez",
       description:
-        'MONTERO has been our primary go-to provider for paper products for all of our shops. Without hesitation, my default choice is to call my MONTERO representative.',
+        "MONTERO has been our primary go-to provider for paper products for all of our shops. Without hesitation, my default choice is to call my MONTERO representative.",
       rating: 5,
       image: null,
     },
@@ -154,7 +154,7 @@ export const dataSite = {
       name: "Cleaning Equipment Sales & Maintenance Advice",
       category: "service",
       description:
-        "Cleaning Equipment Sales & Maintenance Advice\" refers to a comprehensive service that involves not only selling the right cleaning machinery to a client but also providing expert guidance and support on how to maintain that equipment for optimal performance, longevity, and efficiency.",
+        'Cleaning Equipment Sales & Maintenance Advice" refers to a comprehensive service that involves not only selling the right cleaning machinery to a client but also providing expert guidance and support on how to maintain that equipment for optimal performance, longevity, and efficiency.',
       price: "1100",
       stock: 100,
       content: "",
