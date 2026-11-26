@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* "Lab-spec / inspection ticket" palette — a clinical petrol teal
+       (trust, precision) against a cool near-white, with a single fresh
+       lime/citrus accent reserved for "pass" marks, prices, and CTAs.
+       Deliberately distinct from the sibling sites' navy/burgundy/walnut
+       brown palettes. */
+    --background: 180 22% 97%;
+    --foreground: 200 38% 10%;
+    --card: 180 25% 99%;
+    --card-foreground: 200 38% 10%;
+    --popover: 180 25% 99%;
+    --popover-foreground: 200 38% 10%;
+    --primary: 192 68% 18%;
+    --primary-foreground: 180 30% 96%;
+    --secondary: 165 22% 92%;
+    --secondary-foreground: 200 30% 14%;
+    --muted: 195 15% 91%;
+    --muted-foreground: 200 12% 40%;
+    --accent: 84 70% 45%;
+    --accent-foreground: 192 60% 10%;
+    --destructive: 4 70% 45%;
+    --destructive-foreground: 180 30% 97%;
+    --border: 195 16% 85%;
+    --input: 195 16% 85%;
+    --ring: 84 70% 40%;
+    /* Utility hue used for the "spec sheet" ticket/stamp device (dashed
+       perforation, QC stamp ring). Kept distinct from --accent so the
+       lime stays reserved for prices/CTAs. */
+    --ticket: 192 30% 88%;
+    --ticket-foreground: 192 60% 16%;
+    --radius: 0.35rem;
+
+    /* Space Grotesk (geometric, technical display) + Manrope (clean,
+       legible body) + IBM Plex Mono (spec labels: SKU, batch, price,
+       percentages) — a pairing not used by any sibling migration. */
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "Manrope", sans-serif;
+    --font-utility: "IBM Plex Mono", monospace;
+  }
+
+  .dark {
+    --background: 200 32% 8%;
+    --foreground: 180 22% 94%;
+    --card: 200 28% 11%;
+    --card-foreground: 180 22% 94%;
+    --popover: 200 28% 11%;
+    --popover-foreground: 180 22% 94%;
+    --primary: 84 60% 55%;
+    --primary-foreground: 192 60% 10%;
+    --secondary: 200 20% 16%;
+    --secondary-foreground: 180 22% 94%;
+    --muted: 200 20% 16%;
+    --muted-foreground: 195 12% 65%;
+    --accent: 84 70% 50%;
+    --accent-foreground: 192 60% 8%;
+    --destructive: 4 60% 50%;
+    --destructive-foreground: 180 22% 96%;
+    --border: 200 18% 20%;
+    --input: 200 18% 20%;
+    --ring: 84 70% 50%;
+    --ticket: 200 20% 18%;
+    --ticket-foreground: 84 40% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+
+  /* Keep anchor-linked sections clear of the sticky header (status strip +
+     main bar on desktop; single compact bar on mobile). */
+  section[id] {
+    scroll-margin-top: 108px;
+  }
+  @media (min-width: 768px) {
+    section[id] {
+      scroll-margin-top: 128px;
+    }
+  }
+}
+
+/* Signature "inspection ticket" devices used across the site: a dashed
+   perforation edge for review/testimonial tickets and a corner-bracket
+   reticle used to frame photography, both borrowed from quality-control
+   paperwork rather than a generic rounded card. */
+@layer utilities {
+  .ticket-perforated {
+    border-top: 1px dashed hsl(var(--border));
+  }
+  .ticket-perforated::before {
+    content: "";
+    position: absolute;
+    left: -8px;
+    width: 16px;
+    height: 16px;
+    border-radius: 9999px;
+    background: hsl(var(--background));
+    border: 1px solid hsl(var(--border));
+  }
+  .reticle::before,
+  .reticle::after,
+  .reticle-corner::before,
+  .reticle-corner::after {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-color: hsl(var(--accent));
+    z-index: 10;
+  }
+  .reticle::before {
+    top: 10px;
+    left: 10px;
+    border-left: 2px solid;
+    border-top: 2px solid;
+  }
+  .reticle::after {
+    bottom: 10px;
+    right: 10px;
+    border-right: 2px solid;
+    border-bottom: 2px solid;
+  }
+}
