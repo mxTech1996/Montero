@@ -66,7 +66,7 @@ const translations = {
     servicesParagraph:
       "Consulting, audits, training, and distribution — the full chain from assessment to the products on the shelf.",
 
-    // Products / additionals (dataSite.products, 8 real items split by
+    // Products / additionals (dataSite.products, 13 items split by
     // product_type)
     productsEyebrow: "Shop",
     productsHeading: "Cleaning Products",
@@ -106,9 +106,11 @@ const translations = {
     formEmailError: "Please enter a valid email address.",
     formMessageError: "Message must be at least 10 characters.",
     toastSuccessTitle: "Message sent!",
-    toastSuccessDescription: "Thank you for reaching out. We'll be in touch soon.",
+    toastSuccessDescription:
+      "Thank you for reaching out. We'll be in touch soon.",
     toastErrorTitle: "Something went wrong.",
-    toastErrorDescription: "There was a problem with your request. Please try again.",
+    toastErrorDescription:
+      "There was a problem with your request. Please try again.",
     phoneLabel: "Phone",
     emailLabel: "Email",
     addressLabel: "Address",
@@ -216,9 +218,11 @@ const translations = {
     formEmailError: "Ingresa un correo electrónico válido.",
     formMessageError: "El mensaje debe tener al menos 10 caracteres.",
     toastSuccessTitle: "¡Mensaje enviado!",
-    toastSuccessDescription: "Gracias por contactarnos. Te responderemos pronto.",
+    toastSuccessDescription:
+      "Gracias por contactarnos. Te responderemos pronto.",
     toastErrorTitle: "Algo salió mal.",
-    toastErrorDescription: "Hubo un problema con tu solicitud. Inténtalo de nuevo.",
+    toastErrorDescription:
+      "Hubo un problema con tu solicitud. Inténtalo de nuevo.",
     phoneLabel: "Teléfono",
     emailLabel: "Correo",
     addressLabel: "Dirección",
@@ -277,48 +281,70 @@ export const productSpanish: Record<
   number,
   { name: string; description: string }
 > = {
-  876: {
+  1286963288: {
     name: "Dispensador Automático de Jabón",
     description:
-      "Dispensador sin contacto para jabón líquido o gel antibacterial, que promueve la higiene. Activación por sensor de movimiento para evitar la contaminación cruzada. Volumen de dispensado ajustable. Funciona con baterías de larga duración. Diseño moderno y elegante, apto para cualquier espacio. Ideal para hogares, oficinas, restaurantes e instalaciones de salud.",
+      "Dispensador sin contacto para jabón líquido o gel antibacterial que promueve la higiene. Activación por sensor de movimiento para prevenir la contaminación cruzada. Volumen de dispensado ajustable. Funciona con baterías de larga duración. Diseño moderno y elegante, ideal para hogares, oficinas, restaurantes e instalaciones de salud.",
   },
-  877: {
-    name: "Cepillos de Fibra Resistente para Limpieza Pesada",
-    description:
-      "Cepillos de limpieza robustos, diseñados para eliminar suciedad, grasa y manchas difíciles. Características principales: mango ergonómico para mayor comodidad y agarre, cerdas resistentes para tallado intenso, resistentes a químicos y agua caliente, disponibles en varios tamaños según la tarea. Ideales para cocinas, baños, talleres y espacios exteriores.",
-  },
-  878: {
-    name: "Consultoría en Sostenibilidad y Limpieza Verde",
-    description:
-      "La consultoría en sostenibilidad y limpieza verde se refiere a servicios de asesoría especializados que ayudan a empresas, organizaciones e incluso particulares a adoptar prácticas ambientalmente responsables en sus operaciones de limpieza.",
-  },
-  879: {
+  707155691: {
     name: "Venta de Equipo de Limpieza y Asesoría en Mantenimiento",
     description:
-      "La venta de equipo de limpieza con asesoría en mantenimiento es un servicio integral que no solo consiste en vender la maquinaria de limpieza adecuada a un cliente, sino también en brindar orientación experta sobre cómo mantener ese equipo para un desempeño, vida útil y eficiencia óptimos.",
+      "La venta de equipo de limpieza y asesoría en mantenimiento es un servicio integral que incluye la venta de maquinaria adecuada y orientación experta para mantenerla en óptimas condiciones de rendimiento, vida útil y eficiencia.",
   },
-  881: {
+  1606746844: {
     name: "Desinfectante de Grado Industrial",
     description:
-      "Una solución de limpieza y desinfección concentrada, diseñada para áreas de alto tráfico. Características principales: elimina el 99.9% de bacterias y virus, apta para hospitales, escuelas e instalaciones públicas, efecto antibacterial de larga duración, se puede diluir para mayor economía y versatilidad. Ideal para servicios de limpieza profesional y uso comercial.",
+      "Solución concentrada de limpieza y desinfección para áreas de alto tráfico. Elimina el 99.9% de bacterias y virus. Apta para hospitales, escuelas e instalaciones públicas. Efecto antibacterial de larga duración. Se puede diluir para mayor economía y versatilidad. Ideal para servicios de limpieza profesional y uso comercial.",
   },
-  875: {
-    name: "Desarrollo de Programas de Limpieza Personalizados",
+  1346094208: {
+    name: "Microfibra",
     description:
-      "El desarrollo de un programa de limpieza personalizado es un enfoque estratégico para garantizar que un espacio, ya sea comercial o residencial, reciba la atención de limpieza específica que necesita, en lugar de aplicar uno genérico.",
+      "Paños, trapeadores y plumeros de microfibra para limpiar superficies delicadas sin dejar residuos ni rayones.",
   },
-  882: {
+  223506605: {
     name: "Limpiador Multiusos Ecológico",
     description:
-      "Limpiador multiusos ecológico. Solución biodegradable para limpieza del hogar y comercial.",
+      "Limpiador multiusos ecológico con solución biodegradable para la limpieza del hogar y espacios comerciales.",
   },
-  880: {
-    // See src/lib/data.ts: this description is a pre-existing mismatch in
-    // the legacy client data (compliance-risk copy under a cloths
-    // product), preserved as-is rather than rewritten.
+  1523581156: {
+    name: "Bolsa para Aspiradora",
+    description:
+      "Diseñada para retirar polvo, residuos y suciedad de instalaciones comerciales e industriales.",
+  },
+  513392629: {
+    name: "Consultoría en Sostenibilidad y Limpieza Ecológica",
+    description:
+      "La consultoría en sostenibilidad y limpieza ecológica ofrece asesoría especializada para ayudar a empresas, organizaciones y particulares a adoptar prácticas ambientalmente responsables en sus operaciones de limpieza.",
+  },
+  1029308448: {
     name: "Paños de Microfibra para Limpieza",
     description:
-      "Evaluación de riesgos. Identificación de áreas donde el incumplimiento podría generar multas, sanciones legales, daño reputacional, lesiones o impactos ambientales negativos. Mitigación. Desarrollo e implementación de controles y medidas para reducir la probabilidad y el impacto de los riesgos de cumplimiento.",
+      "Evaluación de riesgos: identificación de áreas donde el incumplimiento podría ocasionar multas, sanciones legales, daño reputacional, lesiones o impactos ambientales negativos. Mitigación: desarrollo e implementación de controles y medidas para reducir la probabilidad y el impacto de los riesgos de cumplimiento.",
+  },
+  1226936363: {
+    name: "Kits Profesionales de Limpieza",
+    description:
+      "Kits completos de limpieza que incluyen escobas, trapeadores, cepillos, paños de microfibra y accesorios básicos.",
+  },
+  803994900: {
+    name: "Desarrollo de Programas de Limpieza Personalizados",
+    description:
+      "El desarrollo de un programa de limpieza personalizado permite que un espacio, comercial o residencial, reciba la atención específica que necesita en lugar de aplicar un plan genérico.",
+  },
+  1768041707: {
+    name: "Líquido para Limpieza de Pisos",
+    description:
+      "Productos especializados para lavar, pulir y abrillantar distintos tipos de pisos.",
+  },
+  230882465: {
+    name: "Líquido para Limpieza de Ventanas",
+    description:
+      "Herramientas para limpiar ventanas y superficies de vidrio, como limpiadores, extensiones telescópicas, jaladores y raspadores.",
+  },
+  1417489520: {
+    name: "Cepillos Resistentes para Limpieza Pesada",
+    description:
+      "Cepillos resistentes para eliminar suciedad, mugre y manchas difíciles. Mango ergonómico para un agarre cómodo. Cerdas duraderas para tallado intenso. Resistentes a químicos y agua caliente. Disponibles en varios tamaños. Ideales para cocinas, baños, talleres y áreas exteriores.",
   },
 };
 
@@ -355,7 +381,10 @@ export const serviceSpanish: Record<
 
 // dataSite.info translated (index-keyed: 0 Consulting and Training, 1
 // Supply of Products, 2 Values, 3 Product ingredients, 4 Clients).
-export const infoSpanish: Record<number, { title: string; description: string }> = {
+export const infoSpanish: Record<
+  number,
+  { title: string; description: string }
+> = {
   0: {
     title: "Consultoría y Capacitación",
     description:
@@ -409,22 +438,26 @@ export const referenceSpanish: Record<number, { description: string }> = {
 
 // Intro band: stats counters + core services (legacy CleaningRetailIntro.js,
 // real copy not sourced from dataSite — see migration notes).
-export const introStats: Record<Language, { value: number; label: string }[]> = {
-  en: [
-    { value: 12, label: "Successful Projects" },
-    { value: 5, label: "Years of Experience" },
-    { value: 15, label: "Satisfied Clients" },
-    { value: 20, label: "Strategies Implemented" },
-  ],
-  es: [
-    { value: 12, label: "Proyectos Exitosos" },
-    { value: 5, label: "Años de Experiencia" },
-    { value: 15, label: "Clientes Satisfechos" },
-    { value: 20, label: "Estrategias Implementadas" },
-  ],
-};
+export const introStats: Record<Language, { value: number; label: string }[]> =
+  {
+    en: [
+      { value: 12, label: "Successful Projects" },
+      { value: 5, label: "Years of Experience" },
+      { value: 15, label: "Satisfied Clients" },
+      { value: 20, label: "Strategies Implemented" },
+    ],
+    es: [
+      { value: 12, label: "Proyectos Exitosos" },
+      { value: 5, label: "Años de Experiencia" },
+      { value: 15, label: "Clientes Satisfechos" },
+      { value: 20, label: "Estrategias Implementadas" },
+    ],
+  };
 
-export const introCoreServices: Record<Language, { code: string; title: string }[]> = {
+export const introCoreServices: Record<
+  Language,
+  { code: string; title: string }[]
+> = {
   en: [
     { code: "01", title: "Product Assortment Optimization" },
     { code: "02", title: "Inventory & Supply Chain Management" },
