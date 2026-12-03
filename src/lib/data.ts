@@ -22,11 +22,11 @@ export const dataSite = {
     "Our expert consultants provide tailored advice on everything from product selection and staff training to waste management and compliance with health and safety regulations. In parallel, our retail section offers a curated selection of high quality cleaning products for household and commercial use.",
   subtitle: "Your Partner in Pristine Spaces & Premium Cleaning Essentials",
   image_hero:
-    "https://cms-webserver-statics.s3.amazonaws.com/media/websites/mon.1.jpg",
+    "https://images.pexels.com/photos/38767972/pexels-photo-38767972.jpeg",
   image_hero2:
-    "https://cms-webserver-statics.s3.amazonaws.com/media/websites/mon._2.jpg",
+    "https://images.pexels.com/photos/4481327/pexels-photo-4481327.jpeg",
   iconImage:
-    "https://cms-webserver-statics.s3.amazonaws.com/media/websites/logistica-y-manejo-comercial-montero-high-resolution-logo.png",
+    "https://images.pexels.com/photos/4440564/pexels-photo-4440564.jpeg",
   info: [
     {
       title: "Consulting and Training",
@@ -61,7 +61,7 @@ export const dataSite = {
       description:
         "Offering a comprehensive range of industrial, institutional, and domestic cleaning and hygiene chemicals, systems, and related articles for direct purchase.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_3.jpg",
+        "https://images.pexels.com/photos/5217896/pexels-photo-5217896.jpeg",
     },
     {
       id: 400002,
@@ -69,7 +69,7 @@ export const dataSite = {
       description:
         "Providing expert advice and strategic guidance to businesses (institutions, hospitality, industrial sectors) on optimizing their cleaning operations, product selection, and hygiene protocols.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_4.jpg",
+        "https://images.pexels.com/photos/5816285/pexels-photo-5816285.jpeg",
     },
     {
       id: 400003,
@@ -77,7 +77,7 @@ export const dataSite = {
       description:
         "Conducting detailed assessments and evaluations of existing cleaning practices and hygiene standards to identify areas for improvement and ensure compliance.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_5_.jpg",
+        "https://images.pexels.com/photos/12234106/pexels-photo-12234106.jpeg",
     },
     {
       id: 400004,
@@ -85,7 +85,7 @@ export const dataSite = {
       description:
         "Delivering specialized training programs for staff on effective cleaning techniques, product usage, safety protocols, and general hygiene best practices.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_6_.jpg",
+        "https://images.pexels.com/photos/6195120/pexels-photo-6195120.jpeg",
     },
     {
       id: 400005,
@@ -93,7 +93,7 @@ export const dataSite = {
       description:
         "Offering outsourced cleaning services for various facilities, including offices, private homes, and factories, often employing advanced methods and scientific cleaning principles.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/monn7_.jpg",
+        "https://images.pexels.com/photos/6197108/pexels-photo-6197108.jpeg",
     },
   ],
   references: [

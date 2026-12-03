@@ -481,7 +481,7 @@ export const corePillars: Record<
       description:
         "We analyze your market to develop custom strategies for product assortment, pricing, and merchandising that boost sales and customer loyalty.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/websites/mon.1.jpg",
+        "https://images.pexels.com/photos/38767972/pexels-photo-38767972.jpeg",
     },
     {
       field: "FIELD 02",
@@ -489,7 +489,7 @@ export const corePillars: Record<
       description:
         "Streamline your logistics from supplier to shelf. We help optimize stock levels, reduce waste, and ensure your key products are always available.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/websites/mon._2.jpg",
+        "https://images.pexels.com/photos/4481327/pexels-photo-4481327.jpeg",
     },
     {
       field: "FIELD 03",
@@ -497,7 +497,7 @@ export const corePillars: Record<
       description:
         "Design an efficient and welcoming store layout. We also provide training to equip your staff with deep product knowledge and effective sales techniques.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_3.jpg",
+        "https://images.pexels.com/photos/5217896/pexels-photo-5217896.jpeg",
     },
     {
       field: "FIELD 04",
@@ -505,7 +505,7 @@ export const corePillars: Record<
       description:
         "Gain access to our curated catalog of high-quality, professional-grade cleaning products and chemicals at competitive wholesale prices.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_4.jpg",
+        "https://images.pexels.com/photos/5816285/pexels-photo-5816285.jpeg",
     },
   ],
   es: [
@@ -515,7 +515,7 @@ export const corePillars: Record<
       description:
         "Analizamos tu mercado para desarrollar estrategias a la medida en surtido de productos, precios y exhibición que impulsen las ventas y la lealtad de tus clientes.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/websites/mon.1.jpg",
+        "https://images.pexels.com/photos/38767972/pexels-photo-38767972.jpeg",
     },
     {
       field: "CAMPO 02",
@@ -523,7 +523,7 @@ export const corePillars: Record<
       description:
         "Agilizamos tu logística desde el proveedor hasta el anaquel. Te ayudamos a optimizar niveles de stock, reducir desperdicio y asegurar la disponibilidad de tus productos clave.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/websites/mon._2.jpg",
+        "https://images.pexels.com/photos/4481327/pexels-photo-4481327.jpeg",
     },
     {
       field: "CAMPO 03",
@@ -531,7 +531,7 @@ export const corePillars: Record<
       description:
         "Diseñamos una distribución de tienda eficiente y acogedora. También capacitamos a tu personal con conocimiento profundo de producto y técnicas de venta efectivas.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_3.jpg",
+        "https://images.pexels.com/photos/5217896/pexels-photo-5217896.jpeg",
     },
     {
       field: "CAMPO 04",
@@ -539,7 +539,7 @@ export const corePillars: Record<
       description:
         "Accede a nuestro catálogo seleccionado de productos y químicos de limpieza de grado profesional y alta calidad, a precios de mayoreo competitivos.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/mon_4.jpg",
+        "https://images.pexels.com/photos/5816285/pexels-photo-5816285.jpeg",
     },
   ],
 };
